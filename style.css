@@ -85,3 +85,22 @@ nav a:hover {
     line-height: 1.7;
 }
 
+
+/* Main Button */
+.btn {
+    display: inline-block;
+    background-color: var(--blue);
+    color: var(--white);
+    padding: 14px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Neon Hover Effect */
+.btn:hover {
+    background-color: var(--pink);
+    box-shadow: 0 0 20px var(--pink);
+    transform: translateY(-3px);
+}
