@@ -1,1 +1,42 @@
 
+/* 1. Main colors */
+:root {
+    --black: #0A0A0A;
+    --blue: #007BA7;
+    --pink: #FF2D95;
+    --white: #FFFFFF;
+}
+
+/* 2. General settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 3. Page design */
+body {
+    background-color: var(--black);
+    color: var(--white);
+    font-family: Arial, sans-serif;
+}
+
+/* 4. Header */
+header {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/* 5. Main title */
+header h1 {
+    font-size: 42px;
+    color: var(--blue);
+}
+
+/* 6. Subtitle */
+header p {
+    margin-top: 15px;
+    color: #CCCCCC;
+    font-size: 18px;
+}
+
