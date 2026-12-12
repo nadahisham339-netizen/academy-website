@@ -104,3 +104,69 @@ nav a:hover {
     box-shadow: 0 0 20px var(--pink);
     transform: translateY(-3px);
 }
+
+/* Hero Background Glow */
+#home {
+    background:
+        radial-gradient(
+            circle at 20% 30%,
+            rgba(0, 123, 167, 0.20),
+            transparent 40%
+        ),
+        radial-gradient(
+            circle at 80% 70%,
+            rgba(255, 45, 149, 0.15),
+            transparent 40%
+        );
+}
+
+/* Gradient Title */
+#home h2 {
+    background: linear-gradient(
+        90deg,
+        var(--blue),
+        var(--pink)
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* Button Glow */
+.btn {
+    box-shadow: 0 0 12px rgba(0, 123, 167, 0.35);
+}
+
+.btn:hover {
+    box-shadow: 0 0 22px var(--pink);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    #home h2 {
+        font-size: 32px;
+    }
+
+    #home p {
+        font-size: 16px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .btn {
+        padding: 12px 22px;
+    }
+
+}
