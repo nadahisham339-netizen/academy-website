@@ -170,3 +170,48 @@ nav a:hover {
     }
 
 }
+
+/* Courses Section */
+#courses {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+/* Course Card */
+.course-card {
+    background: #111820;
+    border: 1px solid rgba(0, 123, 167, 0.4);
+    border-radius: 16px;
+    padding: 30px;
+    max-width: 350px;
+    margin: 30px auto;
+    text-align: left;
+    transition: 0.3s ease;
+}
+
+/* Course Title */
+.course-card h3 {
+    color: #007BA7;
+    margin-bottom: 15px;
+}
+
+/* Course Description */
+.course-card p {
+    color: #cccccc;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* Course Level */
+.course-card span {
+    display: block;
+    color: #FF2D95;
+    margin-bottom: 20px;
+}
+
+/* Card Hover */
+.course-card:hover {
+    transform: translateY(-8px);
+    border-color: #FF2D95;
+    box-shadow: 0 0 20px rgba(255, 45, 149, 0.2);
+}
